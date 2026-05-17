@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="weatherCard">
+        <h1>Weather App</h1>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="search city...">
+            <button id="searchBtn"></button>
+        </div>
+    
+        <div id="weather-cards-container">
+            <div class="weather-card">
+                <h2>Tbilisi</h2>
+                <h1 class="temperature">18°C</h1>
+                <p class="info">მიმდინარე ამინდი</p>
+                <img src="/imgs/sun.svg" alt="weather icon" style="width: 70px; height: 70px; margin-top: 15px;">
+            </div>
+        </div>
+    
+        <div class="decorations">
+            <i class="fa-solid fa-sun"></i>
+            <i class="fa-solid fa-cloud"></i>
+            <i class="fa-solid fa-cloud-showers-heavy"></i>
+            <i class="fa-solid fa-wind"></i>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
